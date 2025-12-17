@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Civic Complaint Registration</title>
+</head>
+<center>
+<body>
+
+    <h2>Civic Complaint Registration Form</h2>
+
+    <form action="formp.php" method="post"> 
+
+        <label>NAME :</label><br>
+        <input type="text" name="name" required><br><br>
+
+        <label>Email ID :</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <label>MOBILE NUMBER :</label><br>
+        <input type="text" name="mobile" required><br><br>
+
+        <label>LOCATION :</label><br>
+        <input type="text" name="location" required><br><br>
+
+        <label>TYPE OF CIVIC ISSUE :</label><br>
+        <select name="issue">
+            <option>Garbage Problem</option>
+            <option>Water Supply</option>
+            <option>Road Damage</option>
+            <option>Street Light Issue</option>
+            <option>Drainage Problem</option>
+            <option>Other</option>
+        </select>
+        <br><br>
+
+        <label>COMPLAINT DESCRIPTION :</label><br>
+        <textarea name="description" rows="4" cols="40" required></textarea>
+        <br><br>
+
+        <input type="submit" value="SUBMIT">
+
+    </form>
+
+
+</body>
+</center>
+</html>
